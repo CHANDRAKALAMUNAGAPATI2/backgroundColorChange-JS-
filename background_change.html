@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            color:brown;
+            text-align: center;
+            font-size: 50px;
+        }
+        .but{
+            display: flex;
+            justify-content: center;
+            gap:20px;
+        }
+        button{
+            padding: 10px;
+            border-radius: 5px;
+        }
+        button:hover{
+            box-shadow: 5px 1px 10px white;
+
+        }
+        #red{
+            background-color: red;
+            color:white;
+        }
+        
+        
+        #blue{
+            background-color: blue;
+            color:white;
+        }
+        
+        #green{
+            background-color: green;
+            color:white;
+        }
+        
+        #pink{
+            background-color: pink;
+            color:black;
+        }
+        
+        #orange{
+            background-color: orange;
+            color:white;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 id="head">Background color change</h1>
+    <div class="but">
+    
+    <button id='red' onclick="red()">RED</button>
+    <button id='blue' onclick="blue()">BLUE</button>
+    <button id='green' onclick="green()">GREEN</button>
+    <button id='pink' onclick="pink()">PINK</button>
+    <button id='orange' onclick="orange()">ORANGE</button>
+    
+        </div>
+
+    <script>
+            let h=document.getElementById('head');
+
+        function red(){
+            document.body.style.backgroundColor='red';
+            h.style.color='white';
+            h.innerHTML='Background color :Red'
+        }        
+        function blue(){
+            document.body.style.backgroundColor='blue';
+            h.style.color='white';
+            h.innerHTML='Background color :Blue'          
+        }
+         function green(){
+            document.body.style.backgroundColor='green';
+            h.style.color='white';
+            h.innerHTML='Background color :Green'           
+        } 
+        function pink(){
+            document.body.style.backgroundColor='pink';
+            h.style.color='black';
+            h.innerHTML='Background color :Pink'           
+        }
+         function orange(){
+            document.body.style.backgroundColor='orange';
+            h.style.color='white';
+            h.innerHTML='Background color :Orange'           
+        }
+    </script>
+</body>
+</html>
